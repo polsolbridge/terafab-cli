@@ -1,0 +1,16 @@
+{
+  "name": "terafab-cli",
+  "version": "1.6.8",
+  "description": "Instant No-KYC crypto swap CLI — prices, RPC, swap:quote, x402 pay",
+  "keywords": ["crypto", "swap", "no-kyc", "bitcoin", "monero", "solana", "cli", "defi", "x402"],
+  "homepage": "https://swaptitan.net/cli",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/polsolbridge/terafab-cli"
+  },
+  "license": "MIT",
+  "preferGlobal": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
